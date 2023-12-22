@@ -1,0 +1,1874 @@
+﻿data;atividades;movimentacao;unidades
+09/03/23;Cancelados;Pedidos;9
+09/03/23;Envio Parcial;Pedidos;1
+09/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;497
+09/03/23;RME;Remanejar;5
+10/03/23;Cancelados;Pedidos;14
+10/03/23;RME;Remanejar;1
+10/03/23;Únicos;Verificação;105
+10/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;195
+11/03/23;Cancelados;Pedidos;10
+13/03/23;Extravio;Pedidos;27
+13/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;82
+14/03/23;Cancelados;Pedidos;41
+14/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;473
+15/03/23;EXTRAVIO;Pedidos;27
+15/03/23;Cancelados;pedidos;24
+15/03/23;Envio Parcial;Pedidos;6
+15/03/23;Únicos;Verificação;84
+15/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;415
+15/03/23;Retorno de Produtos Cadastro;Remanejar;92
+16/03/23;Cancelados;Pedidos;9
+16/03/23;Envio Parcial;Pedidos;7
+16/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;323
+17/03/23;Cancelados;Pedidos;10
+17/03/23;Envio Parcial;Pedidos;1
+17/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;73
+18/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;280
+18/03/23;extravio;Pedidos;25
+18/03/23;RAE;Subtrair;36
+20/03/23;Envio Parcial;Pedidos;4
+20/03/23;Cancelados;Pedidos;19
+20/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;184
+21/03/23;Cancelados;Pedidos;8
+21/03/23;Envio Parcial;pedidos;1
+21/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;386
+22/03/23;Envio Parcial;Pedidos;2
+22/03/23;Cancelados;Pedidos;27
+22/03/23;Retorno de Produtos DEVOLUÇÃO;Pedidos;257
+24/03/23;Cancelados;pedidos;16
+24/03/23;Envio Parcial;Pedidos;1
+24/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;186
+24/03/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+25/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;400
+27/03/23;Cancelados;Pedidos;41
+27/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;569
+28/03/23;Únicos;Verificação;114
+28/03/23;RAE;Subtrair;2
+28/03/23;RAE;Subtrair;18
+28/03/23;RAE;Subtrair;20
+28/03/23;RAE;Subtrair;2
+28/03/23;RAE;Subtrair;3
+28/03/23;RAE;Subtrair;5
+28/03/23;RAE;Subtrair;19
+28/03/23;RAE;Adicionar;1
+28/03/23;RAE;Adicionar;20
+28/03/23;RAE;Adicionar;28
+28/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;296
+29/03/23;Extravio;Pedidos;10
+29/03/23;RAE;Adicionar;16
+29/03/23;RAE;Adicionar;7
+29/03/23;RAE;Subtrair;8
+29/03/23;RAE;Subtrair;6
+29/03/23;RAE;Subtrair;2
+29/03/23;RAE;Subtrair;6
+29/03/23;RAE;Adicionar;6
+29/03/23;RAE;Adicionar;2
+29/03/23;RAE;Subtrair;2
+29/03/23;RAE;Adicionar;1
+29/03/23;RAE;Subtrair;1
+29/03/23;RAE;Adicionar;6
+29/03/23;RAE;Subtrair;3
+29/03/23;RAE;Adicionar;58
+29/03/23;Envio Parcial;Pedidos;3
+29/03/23;Cancelados;Pedidos;17
+29/03/23;PDS;Verificação;12
+29/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;515
+29/03/23;RME;Remanejar;1
+29/03/23;RME;Remanejar;16
+29/03/23;PDS - No Local;Encontrado no Local;1
+29/03/23;PDS - Próx. Local;Encontrado Próx. Local;3
+30/03/23;PDS - No Local;Encontrado no Local;1
+30/03/23;PDS - Próx. Local;Encontrado Próx. Local;1
+30/03/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+30/03/23;RME;Remanejar;1
+30/03/23;RME;Remanejar;10
+30/03/23;RAE;Verificação;44
+30/03/23;RAE;Verificação;23
+30/03/23;EAN;Coleta EAN;225
+31/03/23;RAE;Adicionar;2
+31/03/23;RAE;SUBTRAIR;2
+31/03/23;RAE;ADICIONAR;1
+31/03/23;RAE;Subtrair;1
+31/03/23;RAE;ADICIONAR;1
+31/03/23;RAE;Subtrair;1
+31/03/23;RAE;Adicionar;1
+31/03/23;RAE;Adicionar;1
+31/03/23;RAE;Adicionar;2
+31/03/23;RAE;Subtrair;1
+31/03/23;RAE;Adicionar;3
+31/03/23;RAE;Subtrair;3
+31/03/23;PDS - Cancelado;Verificação;4
+31/03/23;PDS - Próx. Local;Encontrado Próx. Local;2
+31/03/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+31/03/23;EAN;Coleta EAN;235
+31/03/23;RAE;Adicionar;3
+31/03/23;RAE;Adicionar;1
+31/03/23;RAE;Subtrair;1
+31/03/23;Únicos;Verificação;96
+31/03/23;Retorno de Produtos DEVOLUÇÃO;Alocação;342
+01/04/23;PDS - Próx. Local;Encontrado Próx. Local;1
+01/04/23;PDS - Cancelado;Verificação;2
+01/04/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+01/04/23;Envio Parcial;Pedidos;2
+01/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;151
+01/04/23;Retorno de Produtos Cadastro;Remanejar;30
+03/04/23;PDS - Próx. Local;Encontrado Próx. Local;1
+03/04/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+03/04/23;PDS - No Local;Encontrado no Local;1
+03/04/23;RAE;Adicionar;6
+03/04/23;RAE;SUBTRAIR;9
+03/04/23;RAE;Adicionar;1
+03/04/23;RAE;SUBTRAIR;2
+03/04/23;RAE;SUBTRAIR;4
+03/04/23;RAE;SUBTRAIR;4
+03/04/23;RAE;SUBTRAIR;5
+03/04/23;RAE;SUBTRAIR;12
+03/04/23;Extravio;Pedidos;12
+03/04/23;Cancelados;Pedidos;16
+03/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;297
+04/04/23;PDS - Próx. Local;Encontrado Próx. Local;3
+04/04/23;PDS - No Local;Encontrado no Local;1
+04/04/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+04/04/23;PDS - Cancelado;Pedidos;5
+04/04/23;Cancelados;Pedidos;16
+04/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;575
+05/04/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+05/04/23;PDS - Cancelado;Pedidos;3
+05/04/23;Cancelados;Pedidos;12
+05/04/23;Envio Parcial;Pedidos;3
+05/04/23;Retorno de Produtos Cadastro;Remanejar;91
+05/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;228
+05/04/23;RAE;Adicionar;9
+05/04/23;RAE;Adicionar;15
+05/04/23;RAE;Adicionar;7
+05/04/23;RAE;Subtrair;25
+06/04/23;RAE;Adicionar;2
+06/04/23;RAE;Adicionar;1
+06/04/23;RAE;Subtrair;1
+06/04/23;Extravio;Pedidos;4
+06/04/23;Únicos;Verificação;104
+06/04/23;PDS - Próx. Local;Encontrado Próx. Local;1
+06/04/23;PDS - No Local;Encontrado no Local;1
+06/04/23;PDS - Cancelado;Pedidos;1
+06/04/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+06/04/23;Adensamento;Espaço Liberado;3060
+06/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;248
+06/04/23;Retorno de Produtos Cadastro;Remanejar;126
+07/04/23;rae;Verificação;31
+10/04/23;PDS - Cancelado;Verificação;8
+10/04/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+10/04/23;Envio Parcial;Pedidos;1
+10/04/23;Cancelados;Pedidos;7
+10/04/23;Extravio;Pedidos;37
+11/04/23;PDS - No Local;Encontrado no Local;4
+11/04/23;PDS - Próx. Local;Encontrado Próx. Local;6
+11/04/23;PDS - Atendido Via RAE;Atendido Via RAE;16
+11/04/23;PDS - Cancelado;Pedidos;7
+11/04/23;RAE;SUBTRAIR;7
+11/04/23;RAE;SUBTRAIR;16
+11/04/23;RAE;SUBTRAIR;1
+11/04/23;RAE;SUBTRAIR;1
+11/04/23;RAE;Adicionar;2
+11/04/23;RAE;Adicionar;3
+11/04/23;RAE;SUBTRAIR;3
+11/04/23;RAE;SUBTRAIR;5
+11/04/23;RAE;Adicionar;5
+11/04/23;Adensamento;Espaço Liberado;1600
+11/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;692
+11/04/23;Envio Parcial;Pedidos;5
+11/04/23;Retorno de Produtos Cadastro;Remanejar;117
+11/04/23;Únicos;Verificação;118
+12/04/23;RAE;Verificação;12
+12/04/23;RAE;Subtrair;2
+12/04/23;RAE;Adicionar;2
+12/04/23;RAE;Subtrair;2
+12/04/23;RAE;Adicionar;2
+12/04/23;RAE;Subtrair;1
+12/04/23;RAE;Adicionar;1
+12/04/23;PDS - No Local;Encontrado no Local;8
+12/04/23;PDS - Próx. Local;Encontrado Próx. Local;3
+12/04/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+12/04/23;PDS - Cancelado;Pedidos;2
+12/04/23;Retorno de Produtos Cadastro;Alocação;87
+12/04/23;Únicos;Verificação;97
+12/04/23;Adensamento;Espaço Liberado;4540
+13/04/23;PDS - Próx. Local;Encontrado Próx. Local;5
+13/04/23;PDS - Cancelado;Pedidos;4
+13/04/23;PDS - Atendido Via RAE;Atendido Via RAE;11
+13/04/23;Cancelados;Pedidos;53
+13/04/23;Envio Parcial;Pedidos;2
+13/04/23;Cancelados;Pedidos;12
+13/04/23;RAE;Subtrair;7
+13/04/23;RAE;Subtrair;9
+13/04/23;RAE;Adicionar;5
+13/04/23;RAE;Verificação;5
+13/04/23;RAE;Subtrair;20
+13/04/23;RAE;Adicionar;1
+13/04/23;RAE;Adicionar;2
+13/04/23;RAE;Subtrair;2
+13/04/23;RAE;Adicionar;3
+13/04/23;RAE;Subtrair;3
+13/04/23;RAE;Adicionar;2
+13/04/23;RAE;Subtrair;2
+13/04/23;RAE;Subtrair;9
+13/04/23;Adensamento;Espaço Liberado;2632
+13/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;442
+13/04/23;Retorno de Produtos Cadastro;Remanejar;35
+14/04/23;RAE;SUBTRAIR;1
+14/04/23;RAE;ADICIONAR;1
+14/04/23;PDS - Próx. Local;Encontrado Próx. Local;2
+14/04/23;PDS - No Local;Encontrado no Local;2
+14/04/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+14/04/23;PDS - Cancelado;Pedidos;2
+14/04/23;RAE;Subtrair;1
+14/04/23;RAE;Adicionar;16
+14/04/23;RAE;Subtrair;16
+14/04/23;RAE;Adicionar;4
+14/04/23;RAE;Subtrair;4
+14/04/23;Cancelados;pedidos;11
+14/04/23;Envio Parcial;Pedidos;1
+14/04/23;Únicos;Verificação;107
+14/04/23;Adensamento;Espaço Liberado;3560
+14/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;406
+14/04/23;Retorno de Produtos Cadastro;Remanejar;86
+15/04/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+15/04/23;PDS - Cancelado;Pedidos;3
+15/04/23;rae;Subtrair;11
+15/04/23;Retorno de Produtos Cadastro;Alocação;569
+17/04/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+17/04/23;PDS - Cancelado;Pedidos;2
+17/04/23;Extravio;Pedidos;9
+17/04/23;RAE;Adicionar;2
+17/04/23;RAE;Subtrair;2
+17/04/23;RAE;Adicionar;1
+17/04/23;RAE;Subtrair;1
+17/04/23;RAE;Adicionar;1
+17/04/23;RAE;Subtrair;1
+17/04/23;RAE;Adicionar;1
+17/04/23;RAE;Subtrair;1
+17/04/23;RAE;Adicionar;2
+17/04/23;RAE;Subtrair;2
+17/04/23;RAE;Subtrair;1
+17/04/23;Cancelados;Pedidos;7
+17/04/23;Envio Parcial;Pedidos;2
+17/04/23;RAE;Subtrair;14
+17/04/23;RAE;Adicionar;16
+17/04/23;RME;Remanejar;25
+17/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;231
+17/04/23;Retorno de Produtos Cadastro;Remanejar;115
+17/04/23;Cancelados;Pedidos;7
+18/04/23;Extravio;Pedidos;9
+18/04/23;RAE;Subtrair;13
+18/04/23;Cancelados;Pedidos;18
+18/04/23;RAE;Subtrair;11
+18/04/23;RME;Remanejar;1
+18/04/23;RME;Remanejar;13
+18/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;394
+18/04/23;Adensamento;Espaço Liberado;3064
+19/04/23;PDS - No Local;Encontrado no Local;1
+19/04/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+19/04/23;PDS - Cancelado;Pedidos;1
+19/04/23;RAE;Adicionar;8
+19/04/23;RAE;Subtrair;3
+19/04/23;RAE;Adicionar;2
+19/04/23;RAE;Subtrair;2
+19/04/23;RAE;Adicionar;2
+19/04/23;RAE;Subtrair;2
+19/04/23;RAE;Adicionar;5
+19/04/23;Envio Parcial;pedidos;1
+19/04/23;Cancelados;Pedidos;30
+19/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;195
+19/04/23;Retorno de Produtos Cadastro;Remanejar;64
+19/04/23;Adensamento;Espaço Liberado;3314
+20/04/23;PDS - Cancelado;Pedidos;2
+20/04/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+20/04/23;Extravio;Pedidos;8
+20/04/23;RAE;Verificação;330
+20/04/23;RAE;Adicionar;28
+20/04/23;RAE;Subtrair;28
+20/04/23;RAE;Subtrair;1
+20/04/23;RAE;Adicionar;1
+20/04/23;RAE;Adicionar;17
+20/04/23;RAE;Subtrair;17
+20/04/23;RAE;Adicionar;1
+20/04/23;RAE;Adicionar;3
+20/04/23;RAE;Subtrair;3
+20/04/23;RAE;Subtrair;14
+20/04/23;Cancelados;Pedidos;16
+20/04/23;Retorno de Produtos Cadastro;Remanejar;298
+20/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;328
+20/04/23;Adensamento;Espaço Liberado;1752
+20/04/23;RAE;Verificação;22
+21/04/23;RAE;Verificação;91
+22/04/23;RAE;Verificação;27
+22/04/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+22/04/23;PDS - Próx. Local;Encontrado Próx. Local;4
+22/04/23;PDS - Cancelado;Pedidos;1
+24/04/23;PDS - No Local;Encontrado no Local;1
+24/04/23;PDS - Cancelado;Pedidos;4
+24/04/23;PDS - Próx. Local;Encontrado Próx. Local;1
+24/04/23;RAE;Subtrair;5
+24/04/23;RAE;Subtrair;7
+24/04/23;RAE;Adicionar;1
+24/04/23;RAE;Adicionar;1
+24/04/23;RAE;Adicionar;1
+24/04/23;RAE;Subtrair;1
+24/04/23;RAE;Subtrair;1
+24/04/23;RAE;Subtrair;2
+24/04/23;RAE;Adicionar;2
+24/04/23;RAE;Subtrair;1
+24/04/23;RAE;Adicionar;1
+24/04/23;Envio Parcial;Pedidos;1
+24/04/23;Cancelados;pedidos;11
+24/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;97
+25/04/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+25/04/23;PDS - Cancelado;Pedidos;5
+25/04/23;RAE;Subtrair;8
+25/04/23;RAE;Subtrair;3
+25/04/23;RAE;ADICIONAR;2
+25/04/23;RAE;Adicionar;4
+25/04/23;RAE;Subtrair;4
+25/04/23;RME;Remanejar;19
+25/04/23;EXTRAVIO;Pedidos;41
+25/04/23;RAE;Subtrair;63
+25/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;608
+26/04/23;RME;Remanejar;10
+26/04/23;PDS - Próx. Local;Encontrado Próx. Local;2
+26/04/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+26/04/23;PDS - Cancelado;Pedidos;5
+26/04/23;RME;Remanejar;4
+26/04/23;Cancelados;Pedidos;20
+26/04/23;Envio Parcial;Pedidos;2
+26/04/23;RAE;Adicionar;7
+26/04/23;RAE;Subtrair;5
+26/04/23;Retorno de Produtos Cadastro;Alocação;483
+26/04/23;Adensamento;Espaço Liberado;6180
+27/04/23;PDS - Próx. Local;Encontrado Próx. Local;2
+27/04/23;PDS - Cancelado;Pedidos;3
+27/04/23;RAE;Verificação;101
+27/04/23;RAE;Subtrair;4
+27/04/23;EXTRAVIO;Pedidos;3
+27/04/23;RAE;Subtrair;8
+27/04/23;RAE;Subtrair;7
+27/04/23;RAE;Adicionar;3
+27/04/23;Cancelados;Pedidos;6
+27/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;277
+27/04/23;Retorno de Produtos Cadastro;Remanejar;322
+27/04/23;Adensamento;Espaço Liberado;2000
+28/04/23;PDS - Próx. Local;Encontrado Próx. Local;1
+28/04/23;PDS - Cancelado;Pedidos;1
+28/04/23;RAE;Adicionar;21
+28/04/23;RAE;Subtrair;21
+28/04/23;RAE;Subtrair;8
+28/04/23;RAE;Verificação;12
+28/04/23;RAE;Subtrair;3
+28/04/23;RAE;Subtrair;2
+28/04/23;RAE;Adicionar;2
+28/04/23;RAE;Adicionar;3
+28/04/23;RAE;ADICIONAR;2
+28/04/23;RME;Remanejar;2
+28/04/23;RME;Remanejar;3
+28/04/23;RME;Remanejar;17
+28/04/23;Adensamento;Espaço Liberado;750
+28/04/23;Retorno de Produtos DEVOLUÇÃO;Alocação;170
+28/04/23;Cancelados;Pedidos;8
+28/04/23;Envio Parcial;Pedidos;1
+29/04/23;PDS - Cancelado;Pedidos;5
+29/04/23;PDS - Próx. Local;Encontrado Próx. Local;1
+29/04/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+02/05/23;PDS - Próx. Local;Pedidos;1
+02/05/23;Cancelados;Pedidos;7
+02/05/23;Envio Parcial;Pedidos;1
+03/05/23;rme;Remanejar;1
+03/05/23;RAE;Verificação;45
+03/05/23;PDS - Cancelado;Pedidos;5
+03/05/23;PDS - Próx. Local;Encontrado Próx. Local;9
+03/05/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+03/05/23;RAE;Adicionar;22
+03/05/23;RAE;Subtrair;20
+03/05/23;Extravio;Pedidos;90
+03/05/23;RAE;Subtrair;93
+03/05/23;Cancelados;Pedidos;22
+03/05/23;Adensamento;Espaço Liberado;1208
+03/05/23;RAE;Adicionar;100
+03/05/23;RAE;Subtrair;100
+03/05/23;RAE;Adicionar;131
+03/05/23;RAE;Subtrair;131
+03/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;422
+03/05/23;Retorno de Produtos Cadastro;Remanejar;65
+04/05/23;Extravio;Pedidos;11
+04/05/23;RAE;Subtrair;15
+04/05/23;PDS - Próx. Local;Encontrado Próx. Local;4
+04/05/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+04/05/23;PDS - Cancelado;Pedidos;4
+04/05/23;RME;Remanejar;30
+04/05/23;RME;Remanejar;18
+04/05/23;RAE;Verificação;32
+04/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;696
+04/05/23;Cancelados;Pedidos;14
+04/05/23;Envio Parcial;Pedidos;3
+04/05/23;Retorno de Produtos Cadastro;Remanejar;151
+05/05/23;RAE;Adicionar;1
+05/05/23;RAE;Adicionar;1
+05/05/23;RAE;Subtrair;10
+05/05/23;RAE;Verificação;6
+05/05/23;PDS - Próx. Local;Encontrado Próx. Local;2
+05/05/23;PDS - Cancelado;Pedidos;5
+05/05/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+05/05/23;RAE;Verificação;6
+05/05/23;Extravio;Pedidos;17
+05/05/23;RAE;Subtrair;25
+05/05/23;RAE;Adicionar;13
+05/05/23;RAE;Subtrair;11
+05/05/23;RME;Remanejar;4
+05/05/23;RME;Remanejar;1
+05/05/23;Cancelados;Pedidos;12
+05/05/23;Envio Parcial;Pedidos;1
+05/05/23;RAE;Subtrair;31
+05/05/23;RAE;Adicionar;31
+05/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;298
+05/05/23;RAE;Adicionar;15
+05/05/23;RAE;Subtrair;3
+05/05/23;Adensamento;Espaço Liberado;700
+05/05/23;Retorno de Produtos Cadastro;Remanejar;51
+06/05/23;RAE;Adicionar;11
+06/05/23;RAE;Subtrair;8
+06/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;374
+06/05/23;Retorno de Produtos Cadastro;Remanejar;13
+06/05/23;RAE;Adicionar;38
+08/05/23;PDS - Cancelado;Pedidos;2
+08/05/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+08/05/23;RAE;Adicionar;23
+08/05/23;RAE;Subtrair;23
+08/05/23;RAE;Verificação;10
+08/05/23;Extravio;Pedidos;74
+08/05/23;RAE;Subtrair;92
+08/05/23;RAE;Adicionar;3
+08/05/23;RAE;Adicionar;2
+08/05/23;RAE;Subtrair;2
+08/05/23;RAE;Subtrair;2
+08/05/23;RAE;Adicionar;9
+08/05/23;RAE;Subtrair;9
+08/05/23;RAE;Adicionar;16
+08/05/23;RAE;Subtrair;16
+08/05/23;RAE;Verificação;10
+08/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;177
+09/05/23;EXTRAVIO;Pedidos;25
+09/05/23;RAE;Subtrair;37
+09/05/23;PDS - Próx. Local;Encontrado no Local;11
+09/05/23;PDS - Cancelado;Pedidos;4
+09/05/23;PDS - Cancelado;Atendido Via RAE;2
+09/05/23;RAE;Adicionar;6
+09/05/23;RAE;Subtrair;7
+09/05/23;RAE;Subtrair;4
+09/05/23;RAE;Adicionar;2
+09/05/23;RAE;Subtrair;1
+09/05/23;RME;Remanejar;10
+09/05/23;Adensamento;Espaço Liberado;2456
+09/05/23;Cancelados;Pedidos;13
+09/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;623
+09/05/23;Retorno de Produtos Cadastro;Remanejar;228
+10/05/23;PDS - Cancelado;Pedidos;3
+10/05/23;PDS - Próx. Local;Encontrado Próx. Local;1
+10/05/23;RAE;Subtrair;3
+10/05/23;RAE;Adicionar;3
+10/05/23;RME;Remanejar;29
+10/05/23;Cancelados;pedidos;17
+10/05/23;RAE;Subtrair;8
+10/05/23;Únicos;Verificação;127
+10/05/23;RAE;Subtrair;4
+10/05/23;Retorno de Produtos Cadastro;Remanejar;449
+10/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;704
+10/05/23;Adensamento;Espaço Liberado;2656
+11/05/23;RAE;Subtrair;6
+11/05/23;RME;Remanejar;90
+11/05/23;RAE;Subtrair;9
+11/05/23;RAE;Adicionar;9
+11/05/23;RME;Remanejar;1
+11/05/23;RAE;Adicionar;11
+11/05/23;RAE;Subtrair;11
+11/05/23;Cancelados;Pedidos;17
+11/05/23;Extravio;Pedidos;18
+11/05/23;RAE;Subtrair;25
+11/05/23;Envio Parcial;Pedidos;1
+11/05/23;Adensamento;Espaço Liberado;3004
+11/05/23;Retorno de Produtos Cadastro;Remanejar;6
+11/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;475
+11/05/23;Únicos;Verificação;92
+11/05/23;RAE;Subtrair;1
+12/05/23;PDS - Atendido Via RAE;Pedidos;1
+12/05/23;PDS - Cancelado;Pedidos;4
+12/05/23;RAE;Adicionar;2
+12/05/23;RAE;Subtrair;4
+12/05/23;rae;Adicionar;6
+12/05/23;rae;Subtrair;6
+12/05/23;RAE;Subtrair;20
+12/05/23;RAE;Adicionar;10
+12/05/23;Envio Parcial;Pedidos;1
+12/05/23;Extravio;Pedidos;13
+12/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;327
+12/05/23;Retorno de Produtos Cadastro;Remanejar;33
+13/05/23;PDS - No Local;Encontrado no Local;1
+13/05/23;PDS - Próx. Local;Encontrado Próx. Local;1
+13/05/23;PDS - Cancelado;Pedidos;1
+13/05/23;Retorno de Produtos Cadastro;Alocação;
+13/05/23;Retorno de Produtos DEVOLUÇÃO;Remanejar;
+15/05/23;RAE;Subtrair;25
+15/05/23;RAE;Adicionar;25
+15/05/23;RME;Verificação;30
+15/05/23;RME;Verificação;24
+15/05/23;RAE;Subtrair;5
+15/05/23;RAE;Adicionar;1
+15/05/23;Envio Parcial;pedidos;1
+15/05/23;Cancelados;pedidos;27
+15/05/23;RAE;Subtrair;2
+15/05/23;RAE;Adicionar;10
+15/05/23;RAE;Subtrair;30
+15/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;385
+16/05/23;Extravio;Pedidos;10
+16/05/23;RAE;Subtrair;14
+16/05/23;RAE;Adicionar;2
+16/05/23;PDS - No Local;Encontrado no Local;2
+16/05/23;PDS - Próx. Local;Encontrado Próx. Local;4
+16/05/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+16/05/23;PDS - Cancelado;Pedidos;5
+16/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;569
+16/05/23;Retorno de Produtos Cadastro;Remanejar;9
+16/05/23;EAN;Coleta EAN;180
+17/05/23;PDS - No Local;Encontrado no Local;1
+17/05/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+17/05/23;PDS - Cancelado;Pedidos;1
+17/05/23;Únicos;Verificação;
+17/05/23;RME;Remanejar;29
+17/05/23;RME;Remanejar;3
+17/05/23;Extravio;Pedidos;30
+17/05/23;RAE;Subtrair;52
+17/05/23;RAE;Subtrair;14
+17/05/23;RAE;Adicionar;20
+17/05/23;EAN;Coleta EAN;277
+17/05/23;RME;Remanejar;64
+17/05/23;Únicos;Verificação;100
+17/05/23;Retorno de Produtos Cadastro;Remanejar;231
+17/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;517
+17/05/23;RAE;Adicionar;6
+18/05/23;RAE;Adicionar;6
+18/05/23;RAE;Subtrair;26
+18/05/23;Envio Parcial;Pedidos;3
+18/05/23;EAN;Coleta EAN;246
+18/05/23;PDS - No Local;Encontrado no Local;1
+18/05/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+18/05/23;PDS - Cancelado;Pedidos;2
+18/05/23;RAE;Verificação;2
+18/05/23;Cancelados;Pedidos;15
+18/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;745
+18/05/23;Retorno de Produtos Cadastro;Remanejar;92
+19/05/23;RAE;Adicionar;3
+19/05/23;RAE;Adicionar;3
+19/05/23;RAE;Subtrair;2
+19/05/23;RME;Remanejar;1
+19/05/23;RAE;Adicionar;24
+19/05/23;RAE;Subtrair;24
+19/05/23;RAE;Subtrair;32
+19/05/23;RAE;Adicionar;32
+19/05/23;Cancelados;pedidos;5
+19/05/23;Envio Parcial;Pedidos;1
+19/05/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+19/05/23;PDS - Cancelado;Pedidos;5
+19/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;391
+19/05/23;Retorno de Produtos Cadastro;Remanejar;85
+20/05/23;PDS - Próx. Local;Encontrado Próx. Local;2
+20/05/23;PDS - No Local;Encontrado no Local;1
+20/05/23;PDS - Cancelado;Pedidos;3
+20/05/23;RAE;Subtrair;8
+20/05/23;RAE;Adicionar;8
+20/05/23;Extravio;Pedidos;12
+20/05/23;RAE;Subtrair;15
+20/05/23;Cancelados;Pedidos;6
+20/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;145
+22/05/23;EAN;Coleta EAN;66
+22/05/23;RME;Remanejar;4
+22/05/23;RME;Remanejar;4
+22/05/23;PDS - Cancelado;Pedidos;3
+22/05/23;Cancelados;Pedidos;19
+22/05/23;Envio Parcial;Pedidos;1
+22/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;550
+22/05/23;Retorno de Produtos Cadastro;Remanejar;82
+24/05/23;RAE;Verificação;30
+24/05/23;RAE;Subtrair;21
+24/05/23;RAE;Adicionar;10
+24/05/23;RAE;Verificação;7
+24/05/23;PDS - Cancelado;Pedidos;10
+24/05/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+24/05/23;PDS - No Local;Encontrado no Local;2
+24/05/23;PDS - Próx. Local;Encontrado Próx. Local;4
+24/05/23;RAE;Adicionar;2
+24/05/23;RAE;Subtrair;2
+24/05/23;Envio Parcial;Pedidos;3
+24/05/23;Cancelados;Pedidos;10
+24/05/23;RAE;Verificação;182
+24/05/23;RME;Remanejar;27
+24/05/23;Retorno de Produtos Cadastro;Remanejar;32
+24/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;449
+24/05/23;Adensamento;Espaço Liberado;4854
+25/05/23;RAE;Adicionar;34
+25/05/23;RAE;Subtrair;40
+25/05/23;RAE;Verificação;23
+25/05/23;PDS - No Local;Encontrado no Local;1
+25/05/23;PDS - Próx. Local;Encontrado Próx. Local;1
+25/05/23;PDS - Cancelado;Pedidos;4
+25/05/23;Extravio;Pedidos;11
+25/05/23;RAE;Subtrair;17
+25/05/23;Envio Parcial;Pedidos;1
+25/05/23;Cancelados;Pedidos;36
+25/05/23;RAE;Subtrair;11
+25/05/23;RAE;Adicionar;11
+25/05/23;Retorno de Produtos Cadastro;Remanejar;59
+25/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;599
+26/05/23;RAE;Subtrair;10
+26/05/23;RAE;Adicionar;1
+26/05/23;RAE;Subtrair;6
+26/05/23;PDS - Cancelado;Pedidos;7
+26/05/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+26/05/23;Cancelados;Pedidos;8
+26/05/23;Extravio;Pedidos;6
+26/05/23;RAE;Subtrair;14
+26/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;394
+26/05/23;Retorno de Produtos Cadastro;Remanejar;60
+26/05/23;Adensamento;Espaço Liberado;1416
+26/05/23;RAE;Adicionar;9
+27/05/23;RAE;Subtrair;9
+27/05/23;RAE;Adicionar;3
+27/05/23;RAE;Verificação;45
+27/05/23;RAE;Adicionar;8
+27/05/23;RAE;Subtrair;7
+27/05/23;Cancelados;Pedidos;8
+27/05/23;PDS - Próx. Local;Encontrado Próx. Local;2
+27/05/23;PDS - No Local;Encontrado no Local;1
+27/05/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+27/05/23;RAE;Verificação;14
+27/05/23;RAE;Verificação;169
+29/05/23;PDS - Cancelado;Pedidos;1
+29/05/23;Envio Parcial;Pedidos;1
+29/05/23;Cancelados;Pedidos;19
+29/05/23;RME;Remanejar;3
+29/05/23;RAE;Adicionar;1
+29/05/23;Extravio;Pedidos;5
+29/05/23;RAE;Subtrair;2
+29/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;448
+29/05/23;Retorno de Produtos Cadastro;Remanejar;9
+30/05/23;Extravio;Pedidos;9
+30/05/23;RAE;Subtrair;13
+30/05/23;RME;Remanejar;26
+30/05/23;RAE;Subtrair;26
+30/05/23;RAE;Adicionar;24
+30/05/23;RAE;Verificação;5
+30/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;804
+30/05/23;Retorno de Produtos Cadastro;Remanejar;137
+30/05/23;PDS - Cancelado;Pedidos;7
+30/05/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+31/05/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+31/05/23;PDS - No Local;Encontrado no Local;1
+31/05/23;PDS - Próx. Local;Encontrado Próx. Local;1
+31/05/23;PDS - Cancelado;Pedidos;1
+31/05/23;RAE;Subtrair;15
+31/05/23;RAE;Adicionar;10
+31/05/23;RAE;Adicionar;3
+31/05/23;Cancelados;Pedidos;11
+31/05/23;RAE;Adicionar;2
+31/05/23;RAE;Subtrair;12
+31/05/23;RME;Remanejar;1
+31/05/23;Retorno de Produtos DEVOLUÇÃO;Alocação;331
+31/05/23;Retorno de Produtos Cadastro;Remanejar;87
+31/05/23;O.R NA EMBALAGEM;Alocação;15
+01/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+01/06/23;PDS - Cancelado;Pedidos;3
+01/06/23;Cancelados;Pedidos;4
+01/06/23;RAE;Subtrair;3
+01/06/23;RAE;Subtrair;8
+02/06/23;RAE;Adicionar;9
+02/06/23;RAE;Subtrair;5
+02/06/23;Envio Parcial;Pedidos;2
+02/06/23;Cancelados;Pedidos;3
+02/06/23;RAE;Verificação;23
+02/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;288
+02/06/23;PDS - Atendido Via RAE;Pedidos;1
+02/06/23;PDS - Cancelado;Pedidos;3
+02/06/23;PDS - Próx. Local;Pedidos;1
+03/06/23;RAE;Adicionar;5
+03/06/23;RAE;Subtrair;4
+03/06/23;RAE;Adicionar;9
+03/06/23;RAE;Subtrair;9
+03/06/23;Cancelados;Pedidos;5
+03/06/23;PDS - Próx. Local;Encontrado Próx. Local;2
+03/06/23;PDS - Cancelado;Pedidos;3
+03/06/23;PDS - No Local;Encontrado no Local;1
+03/06/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+05/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+05/06/23;Cancelados;Pedidos;3
+05/06/23;RAE;Subtrair;1
+05/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;298
+06/06/23;RME;Remanejar;10
+06/06/23;RME;Remanejar;54
+06/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+06/06/23;PDS - No Local;Encontrado no Local;1
+06/06/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+06/06/23;PDS - Cancelado;Pedidos;8
+06/06/23;Extravio;Pedidos;13
+06/06/23;RAE;Subtrair;18
+06/06/23;Cancelados;Pedidos;13
+06/06/23;Envio Parcial;Pedidos;3
+07/06/23;PDS - Cancelado;Pedidos;7
+07/06/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+07/06/23;Cancelados;Pedidos;10
+07/06/23;RAE;Verificação;976
+07/06/23;RME;Remanejar;3
+07/06/23;RAE;Subtrair;2
+07/06/23;RAE;Subtrair;18
+07/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;247
+07/06/23;Transição armazéns;Espaço Liberado;1693
+09/06/23;PDS - Próx. Local;Encontrado Próx. Local;3
+09/06/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+09/06/23;PDS - Cancelado;Pedidos;9
+09/06/23;RAE;Verificação;151
+09/06/23;RAE;Verificação;79
+09/06/23;RME;Remanejar;37
+09/06/23;RAE;Verificação;193
+09/06/23;RAE;Adicionar;50
+09/06/23;RAE;Subtrair;50
+09/06/23;RAE;Adicionar;1
+09/06/23;RAE;Subtrair;1
+09/06/23;RAE;Subtrair;9
+09/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;426
+09/06/23;Transição armazéns;Espaço Liberado;1879
+10/06/23;PDS - No Local;Encontrado Próx. Local;1
+10/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+10/06/23;PDS - Cancelado;Pedidos;9
+10/06/23;Retorno de Produtos Cadastro;Remanejar;13
+10/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;135
+10/06/23;Transição armazéns;alocação FF2;1693
+12/06/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+12/06/23;PDS - Cancelado;Pedidos;3
+12/06/23;RAE;Subtrair;26
+12/06/23;RAE;Adicionar;12
+12/06/23;RAE;Adicionar;1
+12/06/23;RAE;Subtrair;1
+12/06/23;Cancelados;Pedidos;24
+13/06/23;RAE;Subtrair;6
+13/06/23;Extravio;Pedidos;6
+13/06/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+13/06/23;PDS - Cancelado;Pedidos;7
+13/06/23;Cancelados;Pedidos;28
+13/06/23;Envio Parcial;Pedidos;3
+13/06/23;Retorno de Produtos DEVOLUÇÃO;ALOCAÇÃO;433
+14/06/23;RAE;Subtrair;10
+14/06/23;Extravio;Pedidos;9
+14/06/23;PDS - Cancelado;Pedidos;1
+14/06/23;PDS - No Local;Encontrado no Local;2
+14/06/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+14/06/23;RAE;Subtrair;17
+14/06/23;RAE;Adicionar;9
+14/06/23;RAE;Verificação;7
+14/06/23;RAE;Subtrair;6
+14/06/23;EXTRAVIO;Pedidos;6
+14/06/23;RAE;Subtrair;2
+14/06/23;RAE;Adicionar;2
+14/06/23;RAE;Subtrair;2
+14/06/23;RAE;Adicionar;2
+14/06/23;RME;Remanejar;3
+14/06/23;Transição armazéns;Espaço Liberado;368
+14/06/23;Transição armazéns;alocação FF2;2127
+14/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;269
+14/06/23;RAE;Subtrair;6
+15/06/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+15/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+15/06/23;PDS - Cancelado;Pedidos;2
+15/06/23;Cancelados;Pedidos;9
+15/06/23;RAE;Subtrair;7
+15/06/23;RAE;Adicionar;7
+15/06/23;RAE;Verificação;46
+15/06/23;RME;Remanejar;1
+15/06/23;Extravio;Pedidos;15
+15/06/23;RAE;Subtrair;17
+15/06/23;Retorno de Produtos DEVOLUÇÃO;ALOCAÇÃO;556
+15/06/23;Transição armazéns;Espaço Liberado;929
+15/06/23;Retorno de Produtos Cadastro;Remanejar;312
+15/06/23;RAE;Subtrair;3
+16/06/23;RME;Remanejar;2
+16/06/23;RAE;Subtrair;8
+16/06/23;RAE;Adicionar;6
+16/06/23;RAE;Subtrair;6
+16/06/23;PDS - Próx. Local;Encontrado Próx. Local;3
+16/06/23;PDS - No Local;Encontrado no Local;1
+16/06/23;PDS - Cancelado;Pedidos;7
+16/06/23;RAE;Verificação;209
+16/06/23;Cancelados;Pedidos;7
+16/06/23;RAE;Adicionar;48
+16/06/23;RAE;Subtrair;48
+16/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;337
+16/06/23;Retorno de Produtos Cadastro;Remanejar;87
+17/06/23;RAE;Subtrair;9
+17/06/23;RAE;Adicionar;4
+17/06/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+17/06/23;PDS - No Local;Encontrado no Local;1
+17/06/23;PDS - Cancelado;Pedidos;4
+17/06/23;Retorno de Produtos DEVOLUÇÃO;ALOCAÇÃO;185
+17/06/23;Transição armazéns;alocação FF2;1834
+19/06/23;RAE;Adicionar;60
+19/06/23;RAE;Subtrair;60
+19/06/23;Envio Parcial;Pedidos;1
+19/06/23;Cancelados;Pedidos;10
+19/06/23;PDS - Cancelado;Pedidos;3
+19/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+19/06/23;Retorno de Produtos DEVOLUÇÃO;ALOCAÇÃO;235
+20/06/23;PDS - Próx. Local;Encontrado Próx. Local;2
+20/06/23;PDS - No Local;Encontrado no Local;1
+20/06/23;PDS - Cancelado;Pedidos;6
+20/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+20/06/23;RAE;Subtrair;19
+20/06/23;RAE;Adicionar;19
+20/06/23;rme;Remanejar;8
+20/06/23;RME;Remanejar;31
+20/06/23;Transição armazéns;Espaço Liberado;381
+20/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;438
+20/06/23;Únicos;Verificação;90
+21/06/23;Extravio;PEDIDOS;27
+21/06/23;RAE;Subtrair;37
+21/06/23;RME;Remanejar;7
+21/06/23;RAE;Subtrair;46
+21/06/23;RAE;Adicionar;45
+21/06/23;RME;Remanejar;24
+21/06/23;PDS - Cancelado;Pedidos;8
+21/06/23;PDS - Próx. Local;Encontrado Próx. Local;4
+21/06/23;RME;Remanejar;14
+21/06/23;RAE;Verificação;62
+21/06/23;Envio Parcial;Pedidos;2
+21/06/23;Cancelados;Pedidos;16
+21/06/23;rae;Subtrair;1
+21/06/23;Retorno de Produtos Cadastro;Remanejar;128
+21/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;257
+21/06/23;Transição armazéns;alocação FF2;1274
+21/06/23;Transição armazéns;Espaço Liberado;489
+22/06/23;RAE;Subtrair;9
+22/06/23;RAE;Adicionar;5
+22/06/23;RME;Remanejar;2
+22/06/23;Cancelados;Pedidos;4
+22/06/23;RAE;Subtrair;2
+22/06/23;PDS - Cancelado;Pedidos;4
+22/06/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+22/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+22/06/23;Retorno de Produtos Cadastro;Remanejar;260
+22/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;992
+22/06/23;rme;Remanejar;18
+23/06/23;Cancelados;Pedidos;5
+23/06/23;RAE;Subtrair;10
+23/06/23;Únicos;Verificação;260
+23/06/23;RAE;Adicionar;8
+23/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;490
+23/06/23;Retorno de Produtos Cadastro;Remanejar;102
+24/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+24/06/23;PDS - Cancelado;Pedidos;1
+24/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+24/06/23;Envio Parcial;Pedidos;1
+26/06/23;RAE;Subtrair;9
+26/06/23;RAE;Subtrair;1
+26/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;491
+26/06/23;RAE;Verificação;36
+27/06/23;PDS - Próx. Local;Encontrado Próx. Local;2
+27/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+27/06/23;PDS - Cancelado;Pedidos;4
+27/06/23;RME;Remanejar;31
+27/06/23;RAE;Adicionar;703
+27/06/23;RAE;Subtrair;703
+27/06/23;Retorno de Produtos Cadastro;Remanejar;160
+27/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;345
+27/06/23;Cancelados;Pedidos;19
+28/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+28/06/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+28/06/23;PDS - Cancelado;Pedidos;2
+28/06/23;RAE;Adicionar;3
+28/06/23;RAE;Subtrair;18
+28/06/23;Extravio;Pedidos;22
+28/06/23;rae;Verificação;21
+28/06/23;Cancelados;Pedidos;10
+28/06/23;Envio Parcial;Pedidos;3
+28/06/23;RAE;Subtrair;1
+29/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+29/06/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+29/06/23;PDS - Cancelado;Pedidos;4
+29/06/23;RME;Remanejar;150
+29/06/23;Cancelados;Pedidos;20
+29/06/23;Envio Parcial;Pedidos;1
+30/06/23;PDS - No Local;Encontrado no Local;1
+30/06/23;PDS - Próx. Local;Encontrado Próx. Local;1
+30/06/23;PDS - Cancelado;Pedidos;3
+30/06/23;RAE;Verificação;12
+30/06/23;RAE;Subtrair;6
+30/06/23;RAE;Verificação;355
+30/06/23;RAE;Subtrair;4
+30/06/23;Cancelados;Pedidos;10
+30/06/23;RAE;Adicionar;7
+30/06/23;RME;Remanejar;6
+30/06/23;Retorno de Produtos DEVOLUÇÃO;Alocação;332
+30/06/23;Retorno de Produtos Cadastro;Remanejar;22
+03/07/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+03/07/23;PDS - Cancelado;Pedidos;2
+03/07/23;Cancelados;Pedidos;11
+03/07/23;RAE;Subtrair;3
+03/07/23;RAE;Subtrair;12
+03/07/23;Retorno de Produtos Cadastro;Remanejar;34
+03/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;333
+04/07/23;PDS - Cancelado;Pedidos;5
+04/07/23;PDS - Próx. Local;Encontrado Próx. Local;3
+04/07/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+04/07/23;Cancelados;Pedidos;14
+04/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;243
+04/07/23;RME;Remanejar;29
+05/07/23;Cancelados;Pedidos;36
+05/07/23;PDS - Cancelado;Pedidos;1
+05/07/23;PDS - No Local;Encontrado no Local;1
+05/07/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+05/07/23;Envio Parcial;Pedidos;2
+05/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;488
+05/07/23;Retorno de Produtos Cadastro;Remanejar;161
+05/07/23;Transição armazéns;Alocação;3131
+06/07/23;PDS - Próx. Local;Encontrado Próx. Local;1
+06/07/23;PDS - Cancelado;Pedidos;1
+06/07/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+06/07/23;PDS - No Local;Encontrado no Local;2
+06/07/23;Cancelados;Pedidos;11
+06/07/23;Envio Parcial;Pedidos;1
+06/07/23;RAE;Subtrair;3
+06/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;559
+06/07/23;Retorno de Produtos Cadastro;Remanejar;57
+06/07/23;RAE;Verificação;12
+06/07/23;rae;Verificação;405
+06/07/23;rae;Verificação;16
+07/07/23;rae;Verificação;13
+07/07/23;rae;Verificação;8
+07/07/23;PDS - No Local;Encontrado no Local;2
+07/07/23;PDS - Cancelado;Pedidos;2
+07/07/23;PDS - Próx. Local;Encontrado Próx. Local;3
+07/07/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+07/07/23;Cancelados;Pedidos;7
+07/07/23;RAE;Subtrair;1
+07/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;359
+08/07/23;PDS - Próx. Local;Encontrado Próx. Local;1
+08/07/23;PDS - No Local;Encontrado no Local;3
+08/07/23;PDS - Cancelado;Pedidos;3
+08/07/23;Envio Parcial;Pedidos;1
+10/07/23;PDS - No Local;Encontrado no Local;2
+10/07/23;PDS - Cancelado;Pedidos;1
+10/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+10/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;259
+10/07/23;Cancelados;Pedidos;14
+11/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+11/07/23;PDS - No Local;Encontrado no Local;3
+11/07/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+11/07/23;PDS - Cancelado;Pedidos;2
+11/07/23;RAE;Subtrair;5
+11/07/23;RAE;Subtrair;4
+11/07/23;Envio Parcial;Pedidos;1
+11/07/23;Cancelados;Pedidos;10
+11/07/23;RME;Remanejar;36
+11/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;725
+11/07/23;extravio;Pedidos;71
+12/07/23;rae;Verificação;138
+12/07/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+12/07/23;PDS - Cancelado;Pedidos;6
+12/07/23;RAE;Subtrair;1
+12/07/23;RAE;Verificação;34
+12/07/23;Cancelados;Pedidos;12
+12/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;355
+12/07/23;Retorno de Produtos Cadastro;Remanejar;45
+13/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+13/07/23;PDS - Cancelado;Pedidos;4
+13/07/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+13/07/23;PDS - No Local;Encontrado no Local;3
+13/07/23;Cancelados;Pedidos;38
+13/07/23;Envio Parcial;Pedidos;2
+13/07/23;RME;Remanejar;29
+13/07/23;RAE;Subtrair;7
+13/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;817
+13/07/23;Retorno de Produtos Cadastro;Remanejar;9
+14/07/23;rae;Verificação;20
+14/07/23;extravio;Pedidos;21
+14/07/23;PDS - Cancelado;Pedidos;5
+14/07/23;PDS - No Local;Encontrado no Local;1
+14/07/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+14/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+14/07/23;RAE;Verificação;200
+14/07/23;RAE;Adicionar;3
+14/07/23;RAE;Subtrair;6
+14/07/23;Cancelados;Pedidos;19
+14/07/23;Envio Parcial;Pedidos;1
+14/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;618
+14/07/23;Retorno de Produtos Cadastro;Remanejar;9
+14/07/23;Transição armazéns;Alocação;3521
+15/07/23;PDS - No Local;Encontrado no Local;3
+15/07/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+15/07/23;Retorno de produtos devolução;Alocação;145
+15/07/23;rae;Subtrair;3
+15/07/23;Envio Parcial;Pedidos;1
+17/07/23;rae;Verificação;43
+17/07/23;RAE;Subtrair;11
+17/07/23;PDS - Próx. Local;Encontrado Próx. Local;3
+17/07/23;PDS - No Local;Encontrado no Local;3
+17/07/23;PDS - Cancelado;Pedidos;1
+17/07/23;RME;Remanejar;9
+17/07/23;rae;Verificação;17
+17/07/23;Envio Parcial;Pedidos;1
+17/07/23;Cancelados;Pedidos;24
+17/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;201
+17/07/23;Retorno de Produtos Cadastro;Remanejar;44
+18/07/23;PDS - Cancelado;Pedidos;7
+18/07/23;PDS - No Local;Encontrado no Local;1
+18/07/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+18/07/23;PDS - Próx. Local;Encontrado Próx. Local;4
+18/07/23;Cancelados;Pedidos;22
+18/07/23;Retorno de Produtos Cadastro;Remanejar;313
+18/07/23;Retorno de Produtos DEVOLUÇÃO;alocação;807
+18/07/23;Transição armazéns;Espaço Liberado;1132
+19/07/23;rme;Remanejar;12
+19/07/23;rme;Remanejar;5
+19/07/23;PDS - Próx. Local;Encontrado Próx. Local;1
+19/07/23;PDS - Cancelado;Pedidos;3
+19/07/23;Cancelados;Pedidos;8
+19/07/23;Envio Parcial;Pedidos;4
+19/07/23;Retorno de Produtos Cadastro;Alocação;152
+19/07/23;Retorno de Produtos DEVOLUÇÃO;Remanejar;712
+20/07/23;RAE;Adicionar;1
+20/07/23;RAE;Subtrair;11
+20/07/23;PDS - Próx. Local;Encontrado Próx. Local;1
+20/07/23;PDS - No Local;Encontrado no Local;3
+20/07/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+20/07/23;PDS - Cancelado;Pedidos;6
+20/07/23;Cancelados;Pedidos;17
+20/07/23;RAE;Subtrair;3
+20/07/23;rme;Remanejar;8
+20/07/23;RAE;Verificação;21
+20/07/23;Retorno de Produtos DEVOLUÇÃO;ALOcação;541
+20/07/23;Retorno de Produtos Cadastro;Remanejar;215
+20/07/23;Transição armazéns;Espaço Liberado;338
+20/07/23;RME;Remanejar;8
+21/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+21/07/23;PDS - Cancelado;Pedidos;3
+21/07/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+21/07/23;rae;Verificação;46
+21/07/23;rae;Verificação;52
+21/07/23;rme;Remanejar;4
+21/07/23;rae;Verificação;58
+21/07/23;RAE;Subtrair;3
+21/07/23;Envio Parcial;Pedidos;3
+21/07/23;Cancelados;Pedidos;14
+21/07/23;RAE;Subtrair;11
+21/07/23;extravio;Pedidos;24
+21/07/23;rae;Verificação;113
+22/07/23;rae;Subtrair;28
+22/07/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+22/07/23;PDS - Cancelado;Pedidos;8
+22/07/23;Retorno de Produtos Cadastro;Remanejar;39
+22/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;101
+24/07/23;RAE;Verificação;96
+24/07/23;PDS - Cancelado;Pedidos;4
+24/07/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+24/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+24/07/23;RAE;Subtrair;3
+24/07/23;RAE;Verificação;11
+24/07/23;RAE;Subtrair;4
+24/07/23;Cancelados;Pedidos;16
+24/07/23;Envio Parcial;Pedidos;1
+25/07/23;extravio;Pedidos;21
+25/07/23;RAE;Subtrair;37
+25/07/23;RME;Remanejar;17
+25/07/23;rae;Verificação;35
+25/07/23;rae;Verificação;2
+25/07/23;rae;Verificação;1051
+25/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+25/07/23;PDS - Cancelado;Pedidos;4
+25/07/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+25/07/23;RME;Remanejar;2
+25/07/23;Cancelados;Pedidos;30
+25/07/23;RAE;Adicionar;2
+25/07/23;RAE;Subtrair;25
+25/07/23;Envio Parcial;Pedidos;1
+25/07/23;Retorno de Produtos Cadastro;Remanejar;49
+25/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;907
+25/07/23;ean;Verificação;260
+26/07/23;rae;Verificação;57
+26/07/23;RAE;Adicionar;4
+26/07/23;RAE;Subtrair;1
+26/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+26/07/23;PDS - Cancelado;Pedidos;5
+26/07/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+26/07/23;Cancelados;Pedidos;8
+26/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;734
+26/07/23;Retorno de Produtos Cadastro;Remanejar;270
+27/07/23;rae;Verificação;20
+27/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+27/07/23;PDS - Cancelado;Pedidos;4
+27/07/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+27/07/23;Únicos;Verificação;222
+27/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;455
+27/07/23;Retorno de Produtos Cadastro;Remanejar;39
+27/07/23;Extravio;Pedidos;5
+27/07/23;RAE;Subtrair;15
+28/07/23;Extravio;Pedidos;6
+28/07/23;PDS - Cancelado;Pedidos;9
+28/07/23;PDS - No Local;Encontrado no Local;2
+28/07/23;PDS - Próx. Local;Encontrado Próx. Local;1
+28/07/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+28/07/23;EAN;Coleta EAN;214
+28/07/23;Retorno de Produtos DEVOLUÇÃO;Alocação;303
+29/07/23;PDS - Cancelado;Pedidos;2
+29/07/23;PDS - Próx. Local;Encontrado Próx. Local;2
+29/07/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+29/07/23;RAE;Subtrair;21
+29/07/23;RAE;Verificação;14
+29/07/23;Envio Parcial;Pedidos;5
+31/07/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+31/07/23;PDS - Cancelado;Pedidos;1
+31/07/23;Cancelados;Pedidos;14
+31/07/23;Envio Parcial;Pedidos;1
+31/07/23;RAE;Subtrair;24
+01/08/23;rae;Verificação;400
+01/08/23;RAE;Verificação;12
+01/08/23;PDS - Cancelado;Pedidos;6
+01/08/23;PDS - Próx. Local;Encontrado Próx. Local;3
+01/08/23;Envio Parcial;Pedidos;1
+01/08/23;Cancelados;Pedidos;11
+01/08/23;RAE;Subtrair;10
+01/08/23;rme;Remanejar;70
+01/08/23;RAE;Subtrair;4
+01/08/23;RAE;Adicionar;5
+01/08/23;Retorno de Produtos DEVOLUÇÃO;Adicionar;161
+01/08/23;Transição armazéns;Espaço Liberado;2312
+02/08/23;PDS - Cancelado;Pedidos;3
+02/08/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+02/08/23;PDS - Próx. Local;Encontrado Próx. Local;1
+02/08/23;RME;Remanejar;30
+02/08/23;Cancelados;Pedidos;7
+02/08/23;RAE;Subtrair;7
+02/08/23;Retorno de Produtos DEVOLUÇÃO;ALOCAÇÃO;654
+03/08/23;RME;Remanejar;31
+03/08/23;PDS - Cancelado;Pedidos;4
+03/08/23;PDS - Próx. Local;Encontrado Próx. Local;3
+03/08/23;PDS - No Local;Encontrado no Local;2
+03/08/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+03/08/23;RAE;Subtrair;9
+03/08/23;RAE;Adicionar;16
+03/08/23;RAE;Subtrair;9
+03/08/23;Cancelados;Pedidos;1
+03/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;374
+03/08/23;Retorno de Produtos Cadastro;Remanejar;211
+04/08/23;PDS - Cancelado;Pedidos;6
+04/08/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+04/08/23;PDS - Próx. Local;Encontrado Próx. Local;2
+04/08/23;Extravio;Pedidos;12
+04/08/23;Envio Parcial;Pedidos;1
+04/08/23;Cancelados;Pedidos;15
+04/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;91
+04/08/23;Transição armazéns;Espaço Liberado;701
+07/08/23;RAE;Subtrair;11
+07/08/23;Extravio;Pedidos;9
+07/08/23;rae;Verificação;28
+07/08/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+07/08/23;PDS - Cancelado;Pedidos;9
+07/08/23;rae;Verificação;35
+07/07/23;PDS - Atendido Via RAE;Atendido Via RAE;11
+07/07/23;PDS - Cancelado;PEDIDOS;5
+08/08/23;RME;Remanejar;104
+08/08/23;PDS - Próx. Local;Encontrado Próx. Local;7
+08/08/23;PDS - No Local;Encontrado no Local;1
+08/08/23;PDS - Cancelado;Pedidos;17
+08/08/23;PDS - Atendido Via RAE;Atendido Via RAE;14
+08/08/23;RAE;Subtrair;20
+08/08/23;extravio;pedidos;10
+08/08/23;RAE;Subtrair;10
+08/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;290
+09/08/23;Envio Parcial;Pedidos;1
+09/08/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+09/08/23;PDS - No Local;Encontrado no Local;1
+09/08/23;PDS - Cancelado;Pedidos;9
+09/08/23;Extravio;Pedidos;3
+09/08/23;RAE;Subtrair;4
+09/08/23;Envio Parcial;Pedidos;2
+09/08/23;Cancelados;Pedidos;27
+09/08/23;RAE;Subtrair;14
+09/08/23;rme;Remanejar;18
+09/08/23;Retorno de Produtos DEVOLUÇÃO;alOCAÇÃO;501
+09/08/23;Retorno de Produtos Cadastro;Remanejar;57
+10/08/23;PDS - Cancelado;Pedidos;3
+10/08/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+10/08/23;PDS - Próx. Local;Encontrado Próx. Local;5
+10/08/23;RAE;Subtrair;42
+10/08/23;rae;Verificação;45
+10/08/23;rae;Verificação;1
+10/08/23;rae;Verificação;1
+10/08/23;rae;Verificação;36
+10/08/23;RAE;Subtrair;5
+10/08/23;Envio Parcial;Pedidos;1
+10/08/23;Cancelados;Pedidos;4
+10/08/23;Retorno de Produtos Cadastro;Remanejar;94
+10/08/23;Retorno de Produtos DEVOLUÇÃO;alocação;959
+11/08/23;PDS - Cancelado;Pedidos;4
+11/08/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+11/08/23;RAE;Verificação;56
+11/08/23;RAE;Adicionar;5
+11/08/23;Retorno de Produtos Cadastro;Alocação;204
+11/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;262
+12/08/23;RAE;Verificação;33
+12/08/23;RAE;Verificação;11
+12/08/23;RAE;Subtrair;13
+12/08/23;PDS - Cancelado;Pedidos;3
+12/08/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+12/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;133
+14/08/23;Envio Parcial;pedidos;1
+14/08/23;Cancelados;Pedidos;10
+14/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;284
+14/08/23;Retorno de Produtos Cadastro;Remanejar;34
+15/08/23;PDS - No Local;Encontrado no Local;1
+15/08/23;Cancelados;Pedidos;10
+15/08/23;PDS - Atendido Via RAE;Atendido Via RAE;13
+15/08/23;RAE;Subtrair;9
+15/08/23;Extravio;Pedidos;5
+15/08/23;Cancelados;Pedidos;27
+15/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;499
+15/08/23;Retorno de Produtos Cadastro;Remanejar;391
+16/08/23;rme;Remanejar;10
+16/08/23;PDS - Cancelado;Pedidos;2
+16/08/23;PDS - Próx. Local;Pedidos;3
+16/08/23;PDS - Atendido Via RAE;Pedidos;3
+16/08/23;Envio Parcial;Pedidos;3
+16/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;316
+16/08/23;Transição armazéns;Remanejar;900
+16/08/23;Extravio;Pedidos;20
+16/08/23;rae;Subtrair;29
+17/08/23;PDS - Próx. Local;Encontrado Próx. Local;1
+17/08/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+17/08/23;PDS - Cancelado;Pedidos;6
+17/08/23;rae;Verificação;251
+17/08/23;Extravio;Pedidos;9
+17/08/23;RAE;Subtrair;18
+17/08/23;RAE;Adicionar;2
+17/08/23;Envio Parcial;Pedidos;1
+17/08/23;rae;Verificação;477
+18/08/23;PDS - Cancelado;Pedidos;3
+18/08/23;PDS - Próx. Local;Encontrado Próx. Local;4
+18/08/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+18/08/23;rae;Verificação;29
+18/08/23;rae;Verificação;6
+18/08/23;RAE;Subtrair;11
+18/08/23;RAE;Adicionar;9
+18/08/23;rae;Verificação;8
+18/08/23;Cancelados;Pedidos;23
+18/08/23;RME;Remanejar;68
+18/08/23;RAE;Subtrair;11
+18/08/23;RAE;Subtrair;10
+18/08/23;Retorno de Produtos Cadastro;Remanejar;34
+18/08/23;Retorno de Produtos DEVOLUÇÃO;ALOcação;414
+18/08/23;Transição armazéns;ALOcação;3350
+19/08/23;PDS - Atendido Via RAE;Atendido Via RAE;12
+19/08/23;PDS - Cancelado;Pedidos;4
+21/08/23;Extravio;Pedidos;3
+21/08/23;rae;Subtrair;5
+22/08/23;rme;Remanejar;7
+21/08/23;Envio Parcial;Pedidos;1
+21/08/23;Cancelados;Pedidos;9
+22/08/23;PDS - Próx. Local;Encontrado Próx. Local;1
+22/08/23;PDS - Cancelado;Pedidos;6
+22/08/23;PDS - No Local;Encontrado no Local;2
+22/08/23;PDS - Atendido Via RAE;Atendido Via RAE;15
+22/08/23;RAE;Subtrair;30
+22/08/23;Cancelados;Pedidos;13
+22/08/23;Envio Parcial;Pedidos;2
+22/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;317
+22/08/23;Retorno de Produtos Cadastro;Remanejar;72
+22/08/23;Extravio;Pedidos;12
+22/08/23;RAE;Subtrair;5
+23/08/23;RME;Remanejar;1
+23/08/23;rae;Verificação;72
+23/08/23;rae;Verificação;431
+23/08/23;rae;Verificação;2
+23/08/23;PDS - Próx. Local;Encontrado Próx. Local;3
+23/08/23;PDS - Cancelado;Pedidos;3
+23/08/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+23/08/23;rae;Subtrair;6
+23/08/23;Extravio;Pedidos;4
+23/08/23;Cancelados;Pedidos;27
+23/08/23;Retorno de Produtos Cadastro;Remanejar;29
+23/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;702
+23/08/23;Adensamento;Espaço Liberado;358
+24/08/23;PDS - Próx. Local;Encontrado Próx. Local;2
+24/08/23;PDS - Cancelado;Pedidos;3
+24/08/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+24/08/23;Cancelados;Pedidos;8
+24/08/23;Envio Parcial;Pedidos;1
+24/08/23;RAE;Subtrair;3
+24/08/23;RAE;Adicionar;2
+24/08/23;Extravio;Pedidos;5
+24/08/23;RAE;Subtrair;3
+24/08/23;Retorno de Produtos Cadastro;Remanejar;107
+24/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;421
+25/08/23;PDS - Próx. Local;Encontrado Próx. Local;2
+25/08/23;PDS - Cancelado;Pedidos;4
+25/08/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+25/08/23;RME;Remanejar;22
+25/08/23;RME;Remanejar;60
+26/08/23;PDS - Cancelado;Pedidos;3
+26/08/23;PDS - Próx. Local;Encontrado Próx. Local;6
+26/08/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+26/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;177
+28/08/23;PDS - Cancelado;Pedidos;2
+28/08/23;PDS - No Local;Encontrado no Local;2
+28/08/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+28/08/23;Cancelados;Pedidos;12
+28/08/23;Envio Parcial;Pedidos;1
+28/08/23;Extravio;Pedidos;8
+28/08/23;RAE;Subtrair;10
+28/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;566
+29/08/23;PDS - Próx. Local;Encontrado Próx. Local;4
+29/08/23;PDS - Cancelado;Pedidos;8
+29/08/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+29/08/23;Cancelados;Pedidos;17
+29/08/23;RME;Remanejar;4
+29/08/23;Retorno de Produtos Cadastro;Remanejar;236
+29/08/23;Retorno de Produtos DEVOLUÇÃO;alocação;652
+30/08/23;PDS - Cancelado;Pedidos;8
+30/08/23;PDS - No Local;Encontrado no Local;2
+30/08/23;PDS - Próx. Local;Encontrado Próx. Local;3
+30/08/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+30/08/23;RAE;Verificação;123
+30/08/23;RAE;Verificação;116
+30/08/23;RAE;Subtrair;6
+30/08/23;Cancelados;Pedidos;9
+30/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;360
+30/08/23;RME;Verificação;390
+30/08/23;RAE;Verificação;
+31/08/23;PDS - Cancelado;Pedidos;4
+31/08/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+31/08/23;PDS - Próx. Local;Encontrado Próx. Local;1
+31/08/23;Cancelados;Pedidos;15
+31/08/23;Envio Parcial;Pedidos;2
+31/08/23;RAE;Subtrair;2
+31/08/23;Retorno de Produtos Cadastro;Remanejar;55
+31/08/23;Retorno de Produtos DEVOLUÇÃO;Alocação;2034
+31/08/23;RME;Remanejar;4
+01/09/23;PDS - Próx. Local;Encontrado Próx. Local;1
+01/09/23;PDS - Cancelado;Pedidos;2
+01/09/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+01/09/23;RAE;Subtrair;4
+01/09/23;Extravio;Pedidos;4
+01/09/23;RAE;Remanejar;2
+01/09/23;rme;Remanejar;2
+01/09/23;Cancelados;Pedidos;19
+01/09/23;RAE;Remanejar;6
+01/09/23;RAE;Remanejar;8
+02/09/23;PDS - Cancelado;Pedidos;4
+02/09/23;PDS - Próx. Local;Encontrado Próx. Local;1
+02/09/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+02/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;500
+02/09/23;Retorno de Produtos Cadastro;Remanejar;13
+04/09/23;PDS - Cancelado;Pedidos;4
+04/09/23;PDS - Próx. Local;Encontrado Próx. Local;1
+04/09/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+04/09/23;Cancelados;Pedidos;15
+04/09/23;RAE;Remanejar;5
+04/09/23;Extravio;Pedidos;4
+04/09/23;RME;Remanejar;29
+05/09/23;rae;Verificação;12
+05/09/23;PDS - Cancelado;Pedidos;7
+05/09/23;PDS - No Local;Encontrado no Local;1
+05/09/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+05/09/23;PDS - Próx. Local;Encontrado Próx. Local;5
+05/09/23;RAE;Verificação;19
+05/09/23;RME;Remanejar;19
+05/09/23;Extravio;Pedidos;6
+05/09/23;Cancelados;Pedidos;12
+05/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;407
+06/09/23;RME;Remanejar;33
+06/09/23;PDS - Cancelado;Pedidos;3
+06/09/23;PDS - No Local;Encontrado no Local;5
+06/09/23;PDS - Próx. Local;Encontrado Próx. Local;2
+06/09/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+06/09/23;Cancelados;Pedidos;8
+06/09/23;Extravio;Pedidos;3
+06/09/23;RAE;Remanejar;3
+06/09/23;RAE;Remanejar;16
+06/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;640
+06/09/23;Únicos;Verificação;360
+08/09/23;Extravio;Pedidos;7
+08/09/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+08/09/23;Cancelados;Pedidos;4
+08/09/23;RAE;Verificação;27
+08/09/23;RAE;Remanejar;28
+09/09/23;PDS - Cancelado;Pedidos;1
+09/09/23;PDS - Atendido Via RAE;Atendido Via RAE;11
+09/09/23;Cancelados;Pedidos;17
+11/09/23;PDS - No Local;Encontrado no Local;1
+11/09/23;PDS - Próx. Local;Encontrado Próx. Local;1
+11/09/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+11/09/23;PDS - Cancelado;Pedidos;2
+11/09/23;rme;Remanejar;100
+11/09/23;Extravio;Pedidos;3
+11/09/23;rae;Remanejar;6
+11/09/23;rme;Remanejar;8
+11/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;198
+12/09/23;RME;Remanejar;75
+12/09/23;PDS - Cancelado;Pedidos;8
+12/09/23;PDS - Atendido Via RAE;Atendido Via RAE;13
+12/09/23;PDS - No Local;Encontrado no Local;2
+12/09/23;Cancelados;Pedidos;28
+13/09/23;Cancelados;Pedidos;8
+13/09/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+13/09/23;PDS - Cancelado;Pedidos;5
+13/09/23;PDS - Próx. Local;Encontrado Próx. Local;2
+13/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;508
+13/09/23;Retorno de Produtos Cadastro;Remanejar;418
+15/09/23;PDS - No Local;Encontrado no Local;1
+15/09/23;PDS - Cancelado;Pedidos;1
+15/09/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+15/09/23;PDS - Próx. Local;Encontrado Próx. Local;1
+15/09/23;Cancelados;Pedidos;12
+15/09/23;RAE;Remanejar;30
+16/09/23;PDS - No Local;Encontrado no Local;1
+16/09/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+16/09/23;PDS - Cancelado;Pedidos;4
+15/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;796
+16/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;307
+16/09/23;Retorno de Produtos Cadastro;Remanejar;35
+18/09/23;rae;Verificação;120
+19/09/23;RME;Remanejar;1
+19/09/23;PDS - Cancelado;Pedidos;7
+19/09/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+19/09/23;PDS - No Local;Encontrado no Local;3
+19/09/23;PDS - Próx. Local;Encontrado Próx. Local;4
+19/09/23;rme;Remanejar;139
+20/09/23;Extravio;Pedidos;13
+20/09/23;PDS - Cancelado;Pedidos;5
+20/09/23;PDS - No Local;Encontrado no Local;2
+20/09/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+20/09/23;Cancelados;Pedidos;26
+20/09/23;Transição armazéns;Espaço Liberado;1315
+20/09/23;RME;Remanejar;15
+20/09/23;RAE;Verificação;1800
+21/09/23;rae;Verificação;3
+21/09/23;PDS - Cancelado;Pedidos;1
+21/09/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+21/09/23;PDS - Próx. Local;Encontrado Próx. Local;5
+21/09/23;Cancelados;Pedidos;10
+21/09/23;Extravio;Pedidos;11
+21/09/23;RAE;Remanejar;15
+22/09/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+22/09/23;PDS - Próx. Local;Encontrado Próx. Local;2
+22/09/23;PDS - Cancelado;Pedidos;2
+22/09/23;RAE;Remanejar;11
+22/09/23;RAE;Remanejar;17
+22/09/23;Extravio;Pedidos;10
+22/09/23;Cancelados;Pedidos;22
+23/09/23;Cancelados;Pedidos;5
+23/09/23;PDS - Cancelado;Pedidos;2
+23/09/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+25/09/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+25/09/23;PDS - Próx. Local;Encontrado Próx. Local;4
+25/09/23;Cancelados;Pedidos;5
+25/09/23;Extravio;Pedidos;17
+25/09/23;RAE;Remanejar;23
+25/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;495
+25/09/23;rme;Remanejar;21
+26/09/23;rme;Remanejar;5
+26/09/23;PDS - Cancelado;Pedidos;6
+26/09/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+26/09/23;PDS - Próx. Local;Encontrado Próx. Local;4
+26/09/23;RAE;Remanejar;10
+26/09/23;Extravio;Pedidos;10
+26/09/23;Cancelados;Pedidos;19
+27/09/23;PDS - Cancelado;Pedidos;7
+27/09/23;PDS - Próx. Local;Encontrado Próx. Local;3
+27/09/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+27/09/23;Extravio;Pedidos;15
+27/09/23;RAE;Remanejar;19
+27/09/23;RAE;Verificação;37
+27/09/23;Cancelados;Pedidos;9
+27/09/23;rme;Remanejar;57
+27/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;771
+27/09/23;Retorno de Produtos Cadastro;Remanejar;109
+28/09/23;PDS - Cancelado;Pedidos;7
+28/09/23;PDS - Próx. Local;Encontrado Próx. Local;2
+28/09/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+28/09/23;Cancelados;pedidos;15
+28/09/23;rae;Verificação;503
+28/09/23;Retorno de Produtos DEVOLUÇÃO;alocação;621
+28/09/23;Retorno de Produtos Cadastro;Remanejar;361
+29/09/23;rme;Remanejar;21
+29/09/23;PDS - Cancelado;Pedidos;3
+29/09/23;PDS - Próx. Local;Encontrado Próx. Local;2
+29/09/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+29/09/23;Cancelados;Pedidos;10
+29/09/23;RAE;Remanejar;57
+29/09/23;RAE;Remanejar;48
+29/09/23;RAE;Verificação;31
+29/09/23;Retorno de Produtos DEVOLUÇÃO;Alocação;538
+29/09/23;Retorno de Produtos Cadastro;Remanejar;79
+29/09/23;Retorno de Produtos DEVOLUÇÃO;alocação;176
+30/09/23;PDS - Cancelado;Pedidos;6
+30/09/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+30/09/23;Extravio;Pedidos;27
+30/09/23;RAE;Remanejar;31
+30/09/23;Retorno de Produtos DEVOLUÇÃO;alocação;221
+30/09/23;Transição armazéns;Alocação;472
+02/10/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+02/10/23;PDS - Cancelado;Pedidos;2
+02/10/023;Retorno de Produtos DEVOLUÇÃO;alocação;202
+02/10/024;Retorno de Produtos Cadastro;Remanejar;65
+02/10/025;Extravio;Pedidos;24
+03/10/23;PDS - Cancelado;Pedidos;5
+03/10/23;PDS - Próx. Local;Encontrado Próx. Local;4
+03/10/23;PDS - Atendido Via RAE;Atendido Via RAE;12
+03/10/23;Cancelados;Pedidos;36
+03/10/23;Retorno de Produtos Cadastro;Remanejar;661
+03/10/23;Retorno de Produtos DEVOLUÇÃO;alocação;224
+04/10/23;PDS - Cancelado;Pedidos;7
+04/10/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+04/10/23;Cancelados;Pedidos;11
+04/10/23;rae;Verificação;191
+04/10/23;rme;Remanejar;43
+05/10/23;PDS - No Local;Encontrado no Local;4
+05/10/23;PDS - Cancelado;Pedidos;4
+05/10/23;PDS - Próx. Local;Encontrado Próx. Local;3
+05/10/23;Extravio;Pedidos;25
+05/10/23;RAE;Remanejar;38
+05/10/23;rme;Remanejar;4
+05/10/23;rae;Verificação;89
+05/10/23;RAE;Remanejar;3
+05/10/23;Retorno de Produtos Cadastro;Remanejar;28
+05/10/23;Retorno de Produtos DEVOLUÇÃO;alocação;437
+06/10/23;PDS - No Local;Encontrado no Local;1
+06/10/23;PDS - Cancelado;Pedidos;5
+06/10/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+06/10/23;Retorno de Produtos Cadastro;Remanejar;123
+06/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;974
+09/10/23;PDS - Cancelado;Pedidos;3
+09/10/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+09/10/23;Extravio;Pedidos;50
+09/10/23;RAE;Remanejar;67
+09/10/23;RAE;Remanejar;41
+09/10/23;RAE;Remanejar;31
+10/10/23;PDS - No Local;Encontrado no Local;1
+10/10/23;Cancelados;Pedidos;13
+10/10/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+10/10/23;PDS - Próx. Local;Encontrado Próx. Local;5
+10/10/23;Cancelados;Pedidos;27
+10/10/23;RAE;Remanejar;61
+10/10/23;Extravio;Pedidos;41
+10/10/23;rae;Verificação;599
+10/10/23;rme;Remanejar;6
+10/10/23;Retorno de Produtos DEVOLUÇÃO;alocação;397
+10/10/23;Únicos;Verificação;235
+10/10/23;EAN;Verificação;138
+11/10/23;RME;Remanejar;36
+11/10/23;Extravio;Pedidos;9
+11/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;254
+11/10/23;Cancelados;PEDIDOS;25
+13/10/23;PDS - No Local;Encontrado no Local;1
+13/10/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+13/10/23;PDS - Cancelado;Pedidos;8
+13/10/23;Cancelados;Pedidos;7
+13/10/23;Extravio;Pedidos;24
+13/10/23;RME;Remanejar;6
+13/10/23;Retorno de Produtos DEVOLUÇÃO;ALOcação;288
+13/10/23;Retorno de Produtos Cadastro;Remanejar;11
+14/10/23;PDS - Próx. Local;Encontrado Próx. Local;3
+14/10/23;PDS - Cancelado;Atendido Via RAE;8
+14/10/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+16/10/23;PDS - Cancelado;Pedidos;4
+16/10/23;PDS - Próx. Local;Encontrado Próx. Local;4
+16/10/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+16/10/23;RAE;Remanejar;56
+16/10/23;Extravio;Pedidos;49
+16/10/23;Cancelados;Pedidos;41
+16/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;317
+17/10/23;PDS - Cancelado;Pedidos;11
+17/10/23;PDS - Próx. Local;Encontrado Próx. Local;5
+17/10/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+17/10/23;Cancelados;Pedidos;7
+17/10/23;Extravio;Pedidos;16
+17/10/23;RAE;Remanejar;19
+17/10/23;RME;Remanejar;40
+18/10/23;PDS - Cancelado;Pedidos;3
+18/10/23;PDS - No Local;Encontrado no Local;2
+18/10/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+18/10/23;PDS - Próx. Local;Encontrado Próx. Local;8
+18/10/23;Extravio;Pedidos;10
+18/10/23;RAE;Remanejar;11
+18/10/23;RAE;Remanejar;37
+18/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;1169
+18/10/23;Retorno de Produtos Cadastro;Remanejar;154
+19/10/23;PDS - Próx. Local;Encontrado Próx. Local;4
+19/10/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+19/10/23;PDS - Cancelado;Pedidos;5
+19/10/23;Cancelados;Pedidos;1
+19/10/23;RAE;Remanejar;10
+19/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;774
+20/10/23;PDS - Próx. Local;Encontrado Próx. Local;3
+20/10/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+20/10/23;PDS - Cancelado;Pedidos;1
+20/10/23;RME;Remanejar;4
+20/10/23;Extravio;Pedidos;17
+20/10/23;Cancelados;Pedidos;6
+20/10/23;RAE;Remanejar;17
+20/10/23;RAE;Remanejar;10
+20/10/23;Retorno de Produtos Cadastro;Remanejar;186
+20/10/23;Retorno de Produtos DEVOLUÇÃO;alOcação;744
+20/10/23;Transição armazéns;Remanejar;334
+21/10/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+21/10/23;PDS - Próx. Local;Encontrado Próx. Local;1
+21/10/23;Retorno de Produtos Cadastro;Remanejar;96
+21/10/23;Retorno de Produtos DEVOLUÇÃO;alOcação;237
+21/10/23;Transição armazéns;Remanejar;250
+23/10/23;EAN;Verificação;157
+23/10/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+23/10/23;PDS - Cancelado;Pedidos;2
+23/10/23;Cancelados;Pedidos;24
+23/10/23;Extravio;Pedidos;6
+23/10/23;RAE;Remanejar;6
+23/10/23;Transição armazéns;Espaço Liberado;631
+23/10/23;Transição armazéns;Remanejar;742
+23/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;124
+23/10/23;Retorno de Produtos Cadastro;Remanejar;224
+24/10/23;PDS - No Local;Encontrado no Local;1
+24/10/23;PDS - Próx. Local;Encontrado Próx. Local;4
+24/10/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+24/10/23;PDS - Cancelado;Pedidos;7
+24/10/23;rae;Verificação;380
+25/10/23;PDS - Próx. Local;Encontrado Próx. Local;2
+25/10/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+25/10/23;PDS - Cancelado;Pedidos;1
+24/10/23;rme;Remanejar;22
+24/10/23;Retorno de Produtos Cadastro;;11
+24/10/23;Retorno de Produtos DEVOLUÇÃO;;570
+24/10/23;Transição armazéns;Alocação;455
+24/10/23;Transição armazéns;Alocação;1069
+25/10/23;Cancelados;Pedidos;19
+24/10/23;Cancelados;Pedidos;4
+25/10/23;RAE;Remanejar;11
+26/10/23;PDS - Próx. Local;Encontrado Próx. Local;5
+26/10/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+26/10/23;PDS - Cancelado;Pedidos;3
+26/10/23;Cancelados;Pedidos;24
+26/10/23;Retorno de Produtos DEVOLUÇÃO;Alocação;592
+26/10/23;Retorno de Produtos Cadastro;Remanejar;68
+27/10/23;PDS - Próx. Local;Encontrado Próx. Local;2
+27/10/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+27/10/23;PDS - Cancelado;Pedidos;1
+27/10/23;Cancelados;Pedidos;15
+28/10/23;PDS - Próx. Local;Encontrado Próx. Local;1
+28/10/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+28/10/23;PDS - Cancelado;Pedidos;5
+30/10/23;PDS - Próx. Local;Encontrado Próx. Local;2
+30/10/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+30/10/23;PDS - Cancelado;Pedidos;3
+30/10/23;Cancelados;Pedidos;9
+31/10/23;PDS - Próx. Local;Encontrado Próx. Local;3
+31/10/23;PDS - Atendido Via RAE;Atendido Via RAE;12
+31/10/23;PDS - Cancelado;Pedidos;7
+31/10/23;Extravio;Pedidos;24
+30/10/23;Extravio;Pedidos;60
+31/10/23;Cancelados;Pedidos;5
+31/10/23;rme;Remanejar;24
+01/11/23;PDS - Próx. Local;Encontrado Próx. Local;5
+01/11/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+01/11/23;PDS - Cancelado;Pedidos;8
+01/11/23;Cancelados;Pedidos;31
+01/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;744
+01/11/23;Retorno de Produtos Cadastro;Remanejar;34
+03/11/23;PDS - Próx. Local;Encontrado Próx. Local;3
+03/11/23;PDS - No Local;Encontrado no Local;1
+03/11/23;PDS - Atendido Via RAE;Atendido Via RAE;1
+03/11/23;PDS - Cancelado;Pedidos;4
+04/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;195
+04/11/23;PDS - Próx. Local;Encontrado Próx. Local;7
+04/11/23;PDS - Atendido Via RAE;Atendido Via RAE;15
+04/11/23;PDS - Cancelado;Pedidos;9
+06/11/23;PDS - Próx. Local;Encontrado Próx. Local;1
+06/11/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+06/11/23;PDS - Cancelado;Pedidos;2
+06/11/23;Extravio;Pedidos;14
+07/11/23;PDS - Próx. Local;Encontrado Próx. Local;1
+07/11/23;PDS - No Local;Encontrado no Local;2
+07/11/23;PDS - Atendido Via RAE;Atendido Via RAE;10
+07/11/23;PDS - Cancelado;Pedidos;8
+07/11/23;Extravio;Pedidos;9
+07/11/23;Cancelados;Pedidos;15
+07/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;806
+08/11/23;PDS - Próx. Local;Encontrado Próx. Local;2
+08/11/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+08/11/23;PDS - Cancelado;Pedidos;5
+08/11/23;Extravio;Pedidos;2
+08/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;465
+08/11/23;Retorno de Produtos Cadastro;Remanejar;69
+09/11/23;Extravio;Pedidos;4
+09/11/23;PDS - Próx. Local;Encontrado Próx. Local;3
+09/11/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+09/11/23;PDS - Cancelado;Pedidos;3
+09/11/23;Cancelados;Pedidos;13
+10/11/23;Extravio;Pedidos;9
+10/11/23;RAE;Remanejar;9
+10/11/23;PDS - Próx. Local;Encontrado Próx. Local;2
+10/11/23;PDS - No Local;Encontrado no Local;1
+10/11/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+10/11/23;Cancelados;Pedidos;8
+10/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;522
+10/11/23;Retorno de Produtos Cadastro;Remanejar;269
+11/11/23;PDS - Próx. Local;Encontrado Próx. Local;2
+11/11/23;PDS - Atendido Via RAE;Atendido Via RAE;15
+11/11/23;PDS - Cancelado;Pedidos;5
+11/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;61
+13/11/23;Extravio;Pedidos;4
+13/11/23;RAE;Remanejar;4
+13/11/23;PDS - Próx. Local;Encontrado Próx. Local;1
+13/11/23;PDS - Atendido Via RAE;Atendido Via RAE;10
+13/11/23;PDS - Cancelado;Pedidos;4
+13/11/23;Cancelados;Pedidos;25
+14/11/23;Extravio;Pedidos;26
+14/11/23;RAE;Remanejar;44
+14/11/23;PDS - Próx. Local;Encontrado Próx. Local;5
+14/11/23;PDS - No Local;Encontrado no Local;2
+14/11/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+14/11/23;Cancelados;Pedidos;13
+16/11/23;RME;Remanejar;4
+16/11/23;PDS - Próx. Local;Encontrado Próx. Local;3
+16/11/23;PDS - Atendido Via RAE;Atendido Via RAE;10
+16/11/23;PDS - Cancelado;Pedidos;3
+16/11/23;Extravio;Pedidos;8
+16/11/23;RAE;Remanejar;11
+18/11/23;PDS - Próx. Local;Encontrado Próx. Local;5
+18/11/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+18/11/23;PDS - Cancelado;Pedidos;4
+18/11/23;PDS - No Local;Encontrado no Local;1
+20/11/23;Extravio;Pedidos;30
+20/11/23;RAE;Remanejar;46
+20/11/23;PDS - Próx. Local;Encontrado Próx. Local;4
+20/11/23;PDS - Atendido Via RAE;Atendido Via RAE;2
+20/11/23;PDS - Cancelado;Pedidos;1
+21/11/23;PDS - Próx. Local;Encontrado Próx. Local;3
+21/11/23;PDS - Atendido Via RAE;Atendido Via RAE;13
+21/11/23;PDS - Cancelado;Pedidos;11
+21/11/23;PDS - No Local;Encontrado no Local;1
+22/11/23;Extravio;Pedidos;13
+22/11/23;RAE;Remanejar;21
+22/11/23;PDS - Próx. Local;Encontrado Próx. Local;3
+22/11/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+22/11/23;PDS - Cancelado;Pedidos;8
+22/11/23;PDS - No Local;Encontrado no Local;1
+23/11/23;PDS - Próx. Local;Encontrado Próx. Local;4
+23/11/23;PDS - Atendido Via RAE;Atendido Via RAE;8
+23/11/23;PDS - Cancelado;Pedidos;7
+23/11/23;Extravio;Pedidos;26
+23/11/23;RAE;Remanejar;43
+23/11/23;Cancelados;Pedidos;13
+23/11/23;Retorno de Produtos DEVOLUÇÃO;Alocação;387
+23/11/23;Retorno de Produtos Cadastro;Remanejar;20
+24/11/23;PDS - No Local;Encontrado no Local;3
+24/11/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+24/11/23;PDS - Cancelado;Pedidos;8
+24/11/23;PDS - Próx. Local;Encontrado Próx. Local;7
+28/11/23;Extravio;Pedidos;54
+28/11/23;RAE;Remanejar;67
+29/11/23;PDS - Próx. Local;Encontrado Próx. Local;2
+29/11/23;PDS - Cancelado;Pedidos;8
+29/11/23;PDS - Atendido Via RAE;Atendido Via RAE;9
+29/11/23;Cancelados;Pedidos;15
+30/11/23;Extravio;Pedidos;54
+30/11/23;RAE;Remanejar;67
+01/12/23;Extravio;Pedidos;2
+01/12/23;RAE;Remanejar;3
+02/12/23;PDS - Cancelado;Pedidos;6
+02/12/23;PDS - No Local;Encontrado no Local;2
+02/12/23;PDS - Atendido Via RAE;Atendido Via RAE;6
+02/12/23;PDS - Próx. Local;Encontrado Próx. Local;4
+04/12/23;PDS - Próx. Local;Encontrado Próx. Local;5
+04/12/23;PDS - Atendido Via RAE;Atendido Via RAE;5
+04/12/23;PDS - Cancelado;Pedidos;10
+04/12/23;Cancelados;Pedidos;25
+05/12/23;RME;Remanejar;43
+05/12/23;Cancelados;Pedidos;24
+05/12/23;RAE;Remanejar;16
+05/12/23;Extravio;Pedidos;9
+06/12/23;Extravio;Pedidos;11
+06/12/23;RAE;Remanejar;18
+07/12/23;Extravio;Pedidos;40
+07/12/23;RAE;Remanejar;58
+07/12/23;RME;Remanejar;29
+07/12/23;PDS - Próx. Local;Encontrado Próx. Local;8
+07/12/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+07/12/23;PDS - Cancelado;Atendido Via RAE;8
+08/12/23;PDS - Atendido Via RAE;Atendido Via RAE;14
+08/12/23;PDS - No Local;Encontrado no Local;1
+08/12/23;PDS - Próx. Local;Encontrado Próx. Local;12
+08/12/23;PDS - Cancelado;Pedidos;12
+09/12/23;PDS - Cancelado;Pedidos;2
+09/12/23;PDS - Próx. Local;Encontrado Próx. Local;4
+09/12/23;PDS - Atendido Via RAE;Atendido Via RAE;11
+11/12/23;Extravio;Pedidos;3
+11/12/23;PDS - Próx. Local;Encontrado Próx. Local;8
+11/12/23;PDS - Atendido Via RAE;Atendido Via RAE;14
+11/12/23;PDS - Cancelado;Pedidos;18
+12/12/23;Extravio;Pedidos;27
+12/12/23;RAE;Remanejar;38
+12/12/23;PDS - Próx. Local;Encontrado Próx. Local;12
+12/12/23;PDS - Atendido Via RAE;Atendido Via RAE;21
+12/12/23;Cancelados;Pedidos;20
+13/12/23;RAE;Verificação;600
+13/12/23;RME;Remanejar;6
+13/12/23;RAE;Remanejar;28
+13/12/23;Extravio;Pedidos;27
+13/12/23;Cancelados;Pedidos;14
+13/12/23;PDS - Próx. Local;Encontrado Próx. Local;6
+13/12/23;PDS - No Local;Encontrado no Local;2
+13/12/23;PDS - Atendido Via RAE;Atendido Via RAE;17
+13/12/23;PDS - Cancelado;Pedidos;14
+14/12/23;Extravio;Pedidos;30
+14/12/23;RAE;Remanejar;39
+14/12/23;PDS - Cancelado;Pedidos;24
+14/12/23;PDS - Próx. Local;Pedidos;8
+14/12/23;PDS - No Local;Pedidos;3
+14/12/23;PDS - Atendido Via RAE;Pedidos;5
+14/12/23;PDS - Cancelado;Pedidos;28
+15/12/23;Cancelados;Pedidos;15
+15/12/23;Extravio;Pedidos;6
+15/12/23;RAE;Remanejar;6
+15/12/23;RME;Remanejar;4
+15/12/23;PDS - Cancelado;Pedidos;13
+15/12/23;PDS - Próx. Local;Encontrado Próx. Local;6
+15/12/23;PDS - Atendido Via RAE;Atendido Via RAE;11
+16/12/23;PDS - Próx. Local;Pedidos;13
+16/12/23;PDS - No Local;Encontrado no Local;2
+16/12/23;PDS - Atendido Via RAE;Atendido Via RAE;16
+18/12/23;PDS - No Local;Encontrado no Local;1
+18/12/23;PDS - Próx. Local;Encontrado Próx. Local;1
+18/12/23;PDS - Cancelado;Pedidos;6
+18/12/23;PDS - Atendido Via RAE;Atendido Via RAE;3
+19/12/23;PDS - No Local;Encontrado no Local;0
+19/12/23;PDS - Próx. Local;Encontrado Próx. Local;6
+19/12/23;PDS - Cancelado;Pedidos;28
+19/12/23;PDS - Atendido Via RAE;Atendido Via RAE;23
+19/12/23;Cancelados;Pedidos;67
+19/12/23;Extravio;Pedidos;37
+19/12/23;RAE;Remanejar;75
+20/12/23;PDS - No Local;Encontrado no Local;1
+20/12/23;PDS - Próx. Local;Encontrado Próx. Local;2
+20/12/23;PDS - Cancelado;Pedidos;17
+20/12/23;PDS - Atendido Via RAE;Atendido Via RAE;25
+21/12/23;Cancelados;Pedidos;27
+21/12/23;PDS - Cancelado;Pedidos;12
+21/12/23;PDS - Atendido Via RAE;Atendido Via RAE;4
+21/12/23;PDS - Próx. Local;Encontrado Próx. Local;3
+21/12/23;PDS - No Local;Encontrado no Local;2
+22/12/23;PDS - Cancelado;Pedidos;9
+22/12/23;PDS - Atendido Via RAE;Atendido Via RAE;7
+22/12/23;PDS - Próx. Local;Encontrado Próx. Local;2
+22/12/23;PDS - No Local;Encontrado no Local;1
+22/12/23;Cancelados;Pedidos;20
+22/12/23;RAE;Remanejar;65
+22/12/23;Extravio;Pedidos;41
